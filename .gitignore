@@ -1,0 +1,7 @@
+/target/
+*.profraw
+*.profdata
+/snapshot.json
+/samples.jsonl
+/memory.csv
+/rox.prom
